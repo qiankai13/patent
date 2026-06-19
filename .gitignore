@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+scripts/fig*.png
+scripts/fig*.svg
+.DS_Store
